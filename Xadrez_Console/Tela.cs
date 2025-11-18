@@ -14,6 +14,11 @@ namespace Xadrez_Console
             Console.WriteLine();
             Console.WriteLine("Turno: " + partida.turno);
             Console.WriteLine("Aguardando jogada: " + partida.jogadorAtual);
+            if(partida.xeque == true)
+            {
+                Console.WriteLine("XEQUE!");
+            }
+            Console.WriteLine();
         }
         public static void imprimirPecasCapturadas(PartidaDeXadrez partida)
         {
